@@ -11,6 +11,8 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import { Text } from 'react-native/types_generated/index';
+import { Color } from 'react-native/types_generated/Libraries/Animated/AnimatedExports';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -32,6 +34,7 @@ function AppContent() {
         templateFileName="App.tsx"
         safeAreaInsets={safeAreaInsets}
       />
+      <Text style={{Color:'red'}}>group name </Text>
     </View>
   );
 }
